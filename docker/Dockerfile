@@ -13,7 +13,7 @@
 #   docker run --rm -e DATABASE_URL=... -e DIRECT_URL=... apparelflow-erp-migrator
 # -----------------------------------------------------------------------------
 
-FROM node:24.22.3-bookworm-slim@sha256:dc26ae92c9fb15cf6b1d63e20f0944b2efe0f115b20e00be48fb23fceb061c54 AS base
+FROM node:24.22.3-bookworm-slim@sha256:873f586f3794f52281bd039bf02c048a0be08fde619338f9941bad1eb6b34530 AS base
 ENV NEXT_TELEMETRY_DISABLED=1
 # OpenSSL is required by the Prisma query engine (and its platform detection).
 # Package versions are intentionally not pinned: the base image is pinned by digest,
